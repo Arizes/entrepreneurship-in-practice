@@ -1,6 +1,6 @@
 # Business in practice
 
-[Open the interactive course](https://arizes.github.io/entrepreneurship-in-practice/) · [Download the offline collection](https://arizes.github.io/entrepreneurship-in-practice/course.zip) · [Read the EPUB](https://arizes.github.io/entrepreneurship-in-practice/Business-in-practice.epub) · [Open the Excel cash planner](https://arizes.github.io/entrepreneurship-in-practice/Cash-planner.xlsx)
+[Open the interactive course](https://arizes.github.io/entrepreneurship-in-practice/) · [Browse 15 book sources](https://arizes.github.io/entrepreneurship-in-practice/#books) · [Download the offline collection](https://arizes.github.io/entrepreneurship-in-practice/course.zip) · [Read the EPUB](https://arizes.github.io/entrepreneurship-in-practice/Business-in-practice.epub) · [Open the Excel cash planner](https://arizes.github.io/entrepreneurship-in-practice/Cash-planner.xlsx)
 
 A buyer offers you 100 orders a week. Your weekly operating profit would be ₹5,000. Could you still miss payroll? [Try the cash simulator](https://arizes.github.io/entrepreneurship-in-practice/#cash) and change the payment delay before reading the explanation.
 
