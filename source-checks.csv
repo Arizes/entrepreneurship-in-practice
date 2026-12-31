@@ -1,4 +1,5 @@
 ﻿Access check (project date),Address,HTTP or review status,Response title or note. HTTP 200 alone does not establish access to the text.
+2026-12-31,https://a16z.com/why-startups-should-train-their-people,200,Why Startups Should Train Their People | Andreessen Horowitz
 2026-12-31,https://academic.oup.com/jeea/article-abstract/1/4/990/2280902,403,Manual check needed
 2026-12-31,https://academic.oup.com/qje,403,Manual check needed
 2026-12-31,https://academic.oup.com/qje/article/140/2/889/7990658,403,Manual check needed
@@ -42,6 +43,8 @@
 2026-12-31,https://books.google.com/books?id=tvfyz-4JILwC,200,The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to ... - Eric Ries - Google Books
 2026-12-31,https://boslive.icai.org/,200,ICAI BoS
 2026-12-31,https://catalogimages.wiley.com/images/db/pdf/9781405149594.excerpt.pdf,200,PDF response
+2026-12-31,https://cmr.berkeley.edu/1984/05/26-3-perspectives-on-strategy-the-real-story-behind-hondas-success,200,Perspectives on Strategy: The Real Story Behind Honda's Success | California Management Review
+2026-12-31,https://cmr.berkeley.edu/1996/08/38-4-the-honda-effect-revisited,200,The ‘Honda Effect’ Revisited | California Management Review
 2026-12-31,https://consumeraffairs.gov.in/pages/consumer-protection-acts,SSLError,Manual check needed
 2026-12-31,https://content.dgft.gov.in/Website/dgftprod/4f665d2f-20cc-4887-ae6a-5ec912bc0d44/FTP2023_Chapter02.pdf,200,PDF response
 2026-12-31,https://content.dgft.gov.in/Website/dgftprod/6978673f-9c59-4aac-a612-084df7b47e39/HBP2023_Chapter02.pdf,200,PDF response
@@ -52,14 +55,19 @@
 2026-12-31,https://data.worldbank.org/indicator/NY.GDP.PCAP.KN?locations=IN,403,Manual check needed
 2026-12-31,https://dave-donaldson.com/wp-content/uploads/2018/03/Donaldson_RRRaj_AER.pdf,200,PDF response
 2026-12-31,https://digitalcommons.memphis.edu/facpubs/12075/,200,"""Sustained competitive advantage: Temporal dynamics and the incidence a"" by Robert R. Wiggins and Timothy W. Ruefli"
+2026-12-31,https://digitale-objekte.hbz-nrw.de/storage2/2019/11/10/file_14/8769845.pdf,200,PDF response
 2026-12-31,https://doi.org/10.1002/smj.3580,403,Manual check needed
+2026-12-31,https://doi.org/10.1002/smj.4250060306,403,Manual check needed
 2026-12-31,https://doi.org/10.1007/s11747-019-00666-6,Check manually,Client Challenge
 2026-12-31,https://doi.org/10.1016/j.jfineco.2019.06.011,200,Redirecting
 2026-12-31,https://doi.org/10.1017/iop.2023.24,200,Revisiting the design of selection systems in light of new findings regarding the validity of widely used predictors | Industrial and Organizational Psycho
+2026-12-31,https://doi.org/10.1037/apl0001078,200,APA PsycNet
 2026-12-31,https://doi.org/10.1086/720793,403,Manual check needed
+2026-12-31,https://doi.org/10.1093/jleo/7.special_issue.24,403,Manual check needed
 2026-12-31,https://doi.org/10.1093/qje/qjae044,403,Manual check needed
 2026-12-31,https://doi.org/10.1093/qje/qjs044,403,Manual check needed
 2026-12-31,https://doi.org/10.1093/qje/qjv023,403,Manual check needed
+2026-12-31,https://doi.org/10.1093/qje/qjx041,403,Manual check needed
 2026-12-31,https://doi.org/10.1093/restud/rdt046,403,Manual check needed
 2026-12-31,https://doi.org/10.1093/restud/rdz008,403,Manual check needed
 2026-12-31,https://doi.org/10.1111/j.1468-0335.1937.tb00002.x,403,Manual check needed
@@ -74,10 +82,13 @@
 2026-12-31,https://doi.org/10.1257/jep.5.1.97,403,Manual check needed
 2026-12-31,https://doi.org/10.1287/mksc.2017.1065,403,Manual check needed
 2026-12-31,https://doi.org/10.1287/mnsc.2018.3249,403,Manual check needed
+2026-12-31,https://doi.org/10.1287/mnsc.43.4.546,403,Manual check needed
+2026-12-31,https://doi.org/10.1287/msom.1060.0149,403,Manual check needed
 2026-12-31,https://doi.org/10.1509/jm.75.1.46,403,Manual check needed
 2026-12-31,https://doi.org/10.1509/jmkg.64.4.17.18077,403,Manual check needed
 2026-12-31,https://doi.org/10.1509/jmr.16.0163,403,Manual check needed
 2026-12-31,https://doi.org/10.2307/1879431,403,Manual check needed
+2026-12-31,https://doi.org/10.2307/2666999,403,Manual check needed
 2026-12-31,https://doi.org/10.2501/JAR-52-2-252-261,403,Manual check needed
 2026-12-31,https://doi.org/10.3982/ECTA12423,403,Manual check needed
 2026-12-31,https://doi.org/10.5465/ame.1995.9512032192,403,Manual check needed
@@ -103,6 +114,8 @@
 2026-12-31,https://hkcer.hku.hk/Letters/v61/lazear.htm,200,lazear.htm
 2026-12-31,https://ibbi.gov.in/,200,Home
 2026-12-31,https://ideas.repec.org/,200,Economics and Finance Research | IDEAS/RePEc
+2026-12-31,https://ideas.repec.org/a/bla/stratm/v12y1991i3p167-185.html,200,How much does industry matter?
+2026-12-31,https://ideas.repec.org/a/bla/stratm/v18y1997is1p15-30.html,200,"How Much Does Industry Matter, Really?"
 2026-12-31,https://ideas.repec.org/a/bla/stratm/v21y2000i2p127-154.html,200,What have we learned about generic competitive strategy? A meta‐analysis
 2026-12-31,https://ideas.repec.org/a/bla/stratm/v29y2008i11p1141-1154.html,200,Strategic resources and performance: a meta‐analysis
 2026-12-31,https://ideas.repec.org/a/ucp/jpolec/doi10.1086-724320.html,200,Returns to On-the-Job Soft Skills Training
@@ -115,6 +128,7 @@
 2026-12-31,https://ink.library.smu.edu.sg/lkcsb_research/6894,200,Response without a title
 2026-12-31,https://ipindia.gov.in/page-content/basics-of-trademarks,200,Basics of Trademarks | Before You Apply | Trade Marks | IP India
 2026-12-31,https://iris.unibocconi.it/handle/11565/4013977,403,Manual check needed
+2026-12-31,https://journal.aravind.org/Digital%20Report_24-25/,200,Aravind Annual Activity Report 2025-2026
 2026-12-31,https://jp-dube.com/research/papers/pricing%20and%20welfare.pdf,200,PDF response
 2026-12-31,https://knowledge.uchicago.edu/records/tksta-hvw75,200,Personalized Pricing and Consumer Welfare | UChicago Knowledge
 2026-12-31,https://leeds-faculty.colorado.edu/bhagat/vc-decisions.pdf,200,PDF response
@@ -124,6 +138,7 @@
 2026-12-31,https://mheducation.com/highered/ideas/i/1444920-cachon-operations-management-3e/0,200,PDF response
 2026-12-31,https://microdata.worldbank.org/catalog/6500/study-description,200,India - World Bank Enterprise Survey 2022
 2026-12-31,https://mixtape.scunning.com/09-difference_in_differences,200,9 Difference-in-Differences Fundamentals – Causal Inference: The Remix
+2026-12-31,https://mpra.ub.uni-muenchen.de/21442/,200,The resource-based view: A review and assessment of its critiques Munich Personal RePEc Archive
 2026-12-31,https://msuweb.montclair.edu/~lebelp/coasenatfirmec1937.pdf,200,PDF response
 2026-12-31,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf,200,PDF response
 2026-12-31,https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-7/,200,Lecture 7: What is a Beachhead Market | New Enterprises | Sloan School of Management | MIT OpenCourseWare
@@ -183,6 +198,7 @@
 2026-12-31,https://www.brucehardie.com/papers/021/sbg_2006-05-30.pdf,200,PDF response
 2026-12-31,https://www.bseindia.com/,200,LIVE Stock/Share Market | Indian Stock/Share Market LIVE | BSE SENSEX | BSE (formerly Bombay Stock Exchange)
 2026-12-31,https://www.cambridge.org/core/books/abs/rethinking-markets-in-modern-india/banking-in-the-bazaar-the-nattukottai-chettiars/3E8F6444273505EA001385B2F5310679,200,Banking in the Bazaar: The Nattukottai Chettiars (Chapter 2) - Rethinking Markets in Modern India
+2026-12-31,https://www.coursera.org/learn/wharton-operations,200,Response without a title
 2026-12-31,https://www.dgft.gov.in/CP/,200,Directorate General of Foreign Trade | Ministry of Commerce and Industry | Government of India
 2026-12-31,https://www.econlib.org/library/Enc/bios/Jevons.html,200,William Stanley Jevons - Econlib
 2026-12-31,https://www.econlib.org/library/Smith/smWN.html?chapter_num=4,200,An Inquiry into the Nature and Causes of the Wealth of Nations - Econlib
@@ -193,6 +209,8 @@
 2026-12-31,https://www.fssai.gov.in/business/licensing,200,FSSAI - Food Safety and Standards Authority of India
 2026-12-31,https://www.gsb.stanford.edu/faculty-research/publications/how-do-venture-capitalists-make-decisions,200,How Do Venture Capitalists Make Decisions?: Journal Article
 2026-12-31,https://www.gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf,200,PDF response
+2026-12-31,https://www.hbs.edu/faculty/Pages/item.aspx?num=10698,202,Manual check needed
+2026-12-31,https://www.hbs.edu/faculty/Pages/item.aspx?num=38410,202,Manual check needed
 2026-12-31,https://www.hbs.edu/ris/Publication%20Files/ascarza_jmr_18_783d54d4-e548-41ed-b1d7-8a180f1ae85a.pdf,200,PDF response
 2026-12-31,https://www.icai.org/post/compendium-of-indian-accounting-standards-and-ind-as-guidance-material,200,Response without a title
 2026-12-31,https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/,200,IFRS - IAS 7 Statement of Cash Flows
@@ -210,6 +228,7 @@
 2026-12-31,https://www.mca.gov.in/,403,Manual check needed
 2026-12-31,https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf,200,PDF response
 2026-12-31,https://www.mheducation.com/highered/mhp/product/spin-selling.html,200,SPIN Selling | 1st Edition | Neil Rackham | McGraw Hill
+2026-12-31,https://www.mheducation.com/highered/product/operations-management-cachon.html,200,Operations Management | 2025 Release | Gerard Cachon | McGraw Hill
 2026-12-31,https://www.mitpressjournals.org/doi/pdfplus/10.1162/itgg.2007.2.4.35,200,PDF response
 2026-12-31,https://www.momtestbook.com/teachers,200,Teacher Resources | The Mom Test
 2026-12-31,https://www.mospi.gov.in/sites/default/files/press_release/HCES_Press_Note_2023-24_27122024_rev.pdf,200,PDF response
